@@ -13,7 +13,13 @@
         <p class="autor">Desenvolvido por: <strong>🥇​Mirelix🥇​</strong></p>
     </header>
     <main class="card">
-        <img src=https://share.google/7yRuwsfIl9mx3rw4B">
+        <img src=https://share.google/7yRuwsfIl9mx3rw4B</p>
+
+        <button class="botao-saber-mais">Saiba Mais</button>
+    </main>
+
+</body>
+</html> </p>
 
         <p class="descricao">
          "Paisagens mais bonitas da austrália"
