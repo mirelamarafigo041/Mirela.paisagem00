@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Site sobre a Austrália</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>O Futuro da Robótica</h1>
+        <p class="autor">Desenvolvido por: <strong>🥇​Mirelix🥇​</strong></p>
+    </header>
+    <main class="card">
+        <img src=https://share.google/7yRuwsfIl9mx3rw4B">
+
+        <p class="descricao">
+         "Paisagens mais bonitas da austrália"
+        </p>
+
+        <button class="botao-saber-mais">Saiba Mais</button>
+    </main>
+
+</body>
+</html>
